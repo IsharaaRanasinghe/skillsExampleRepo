@@ -1,0 +1,11 @@
+{
+  "name": "skills-example-repo",
+  "version": "1.0.0",
+  "description": "Sample repo for testing the jira-triage skill end to end.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "lint": "node --check src/discount.js"
+  },
+  "license": "MIT"
+}
